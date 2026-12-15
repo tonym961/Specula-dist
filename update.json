@@ -1,8 +1,8 @@
 {
-  "versionCode": 81,
-  "versionName": "0.81",
-  "apkUrl": "https://raw.githubusercontent.com/tonym961/Specula-dist/main/apks/Specula-0.81.apk",
-  "notes": "0.81 — Mac Alte prestazioni: richieste di keyframe/RTCP allineate all'offerta. (Dalla 0.79 serve reinstallare una volta: nuova chiave di firma.)",
+  "versionCode": 82,
+  "versionName": "0.82",
+  "apkUrl": "https://raw.githubusercontent.com/tonym961/Specula-dist/main/apks/Specula-0.82.apk",
+  "notes": "0.82 — Mac: alla connessione scegli Standard o Alte prestazioni (cambiabile dal menu Modalità). Corretti il crash e la chiusura della sessione in Alte prestazioni. Opzione 'Adatta al telefono' (risoluzione dinamica) nel menu Modalità.",
   "mandatory": false,
-  "sha256": "23add648b04785373a9451a34b17278962f911268185147df9464d1ed2921faa"
+  "sha256": "94d96d5ad2d5186d5d2e762c75af9500978be76ed3cd280edab3fe927e08437d"
 }
