@@ -1,8 +1,8 @@
 {
-  "versionCode": 84,
-  "versionName": "0.84",
-  "apkUrl": "https://raw.githubusercontent.com/tonym961/Specula-dist/main/apks/Specula-0.84.apk",
-  "notes": "0.84 — Mac Alte prestazioni come il client nativo: lo schermo si adatta al telefono e segue la rotazione; con il Mac bloccato si vede la finestra di login; avviso quando lo schermo del Mac va in stop (un tocco lo riattiva); la sessione non cade più quando il video si ferma.",
+  "versionCode": 85,
+  "versionName": "0.85",
+  "apkUrl": "https://raw.githubusercontent.com/tonym961/Specula-dist/main/apks/Specula-0.85.apk",
+  "notes": "0.85 — Barra degli strumenti mobile: trascinala dove vuoi dalla linguetta, resta al suo posto anche ruotando. Reti dell'app ZeroTier utilizzabili per i server (scegli \"ZeroTier (app)\" nella VPN del server), anche con Alte prestazioni. Lo schermo virtuale sul Mac ha il nome del client nativo.",
   "mandatory": false,
-  "sha256": "ca0c6b70d2904c5b70f662d37126b41e3e8742b89f221b5d63d1a38cad4482a5"
+  "sha256": "78f7358b70e26ced9924e94c130d421c3985c0cbeb975040deeca5adf51422c0"
 }
