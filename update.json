@@ -1,8 +1,8 @@
 {
-  "versionCode": 79,
-  "versionName": "0.79",
-  "apkUrl": "https://raw.githubusercontent.com/tonym961/Specula-dist/main/apks/Specula-0.79.apk",
-  "notes": "0.79 SPERIMENTALE — RDP con accelerazione hardware H.264 (Android MediaCodec) + pipeline RDPGFX; molto piu fluido su ZeroTier/4G. Rollback pronto.",
+  "versionCode": 80,
+  "versionName": "0.80",
+  "apkUrl": "https://raw.githubusercontent.com/tonym961/Specula-dist/main/apks/Specula-0.80.apk",
+  "notes": "0.80 — Mac: modalità Alte prestazioni di Condivisione schermo (video HEVC su UDP, display virtuale alla risoluzione del telefono). Se il Mac non la concede resta il VNC classico. Nuova chiave di firma: chi viene dalla 0.79 deve disinstallare e reinstallare una volta.",
   "mandatory": false,
-  "sha256": "374f64e08965036cb51c2895f23a8eeca3a673d3545855c18a4a03c10e2b6f61"
+  "sha256": "81bf2d12d355de0f4d4536cf72cde61e89f08399a3d88a886ec812e2190d3945"
 }
