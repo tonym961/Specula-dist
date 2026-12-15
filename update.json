@@ -1,8 +1,8 @@
 {
-  "versionCode": 83,
-  "versionName": "0.83",
-  "apkUrl": "https://raw.githubusercontent.com/tonym961/Specula-dist/main/apks/Specula-0.83.apk",
-  "notes": "0.83 — Mac Alte prestazioni: con più monitor il video non è più stirato; si apre sul monitor principale (quello trasmesso).",
+  "versionCode": 84,
+  "versionName": "0.84",
+  "apkUrl": "https://raw.githubusercontent.com/tonym961/Specula-dist/main/apks/Specula-0.84.apk",
+  "notes": "0.84 — Mac Alte prestazioni come il client nativo: lo schermo si adatta al telefono e segue la rotazione; con il Mac bloccato si vede la finestra di login; avviso quando lo schermo del Mac va in stop (un tocco lo riattiva); la sessione non cade più quando il video si ferma.",
   "mandatory": false,
-  "sha256": "eeb35b4cc3cdbfed9ca33a68c3d1d8fa230a29b5c827ddf45132d1ca81492efd"
+  "sha256": "ca0c6b70d2904c5b70f662d37126b41e3e8742b89f221b5d63d1a38cad4482a5"
 }
