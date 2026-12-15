@@ -1,8 +1,8 @@
 {
-  "versionCode": 80,
-  "versionName": "0.80",
-  "apkUrl": "https://raw.githubusercontent.com/tonym961/Specula-dist/main/apks/Specula-0.80.apk",
-  "notes": "0.80 — Mac: modalità Alte prestazioni di Condivisione schermo (video HEVC su UDP, display virtuale alla risoluzione del telefono). Se il Mac non la concede resta il VNC classico. Nuova chiave di firma: chi viene dalla 0.79 deve disinstallare e reinstallare una volta.",
+  "versionCode": 81,
+  "versionName": "0.81",
+  "apkUrl": "https://raw.githubusercontent.com/tonym961/Specula-dist/main/apks/Specula-0.81.apk",
+  "notes": "0.81 — Mac Alte prestazioni: richieste di keyframe/RTCP allineate all'offerta. (Dalla 0.79 serve reinstallare una volta: nuova chiave di firma.)",
   "mandatory": false,
-  "sha256": "81bf2d12d355de0f4d4536cf72cde61e89f08399a3d88a886ec812e2190d3945"
+  "sha256": "23add648b04785373a9451a34b17278962f911268185147df9464d1ed2921faa"
 }
