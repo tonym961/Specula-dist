@@ -5,3 +5,5 @@ debug APK releases and the `update.json` manifest the app's in-app auto-updater 
 
 - Latest APK: see **Releases**.
 - Auto-update manifest: [`update.json`](update.json).
+
+- Windows: installer and auto-update manifest in [`windows/`](windows/) ([`windows/update.json`](windows/update.json)).

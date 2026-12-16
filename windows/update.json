@@ -1,0 +1,7 @@
+{
+    "versionName":  "0.85.0",
+    "exeUrl":  "https://raw.githubusercontent.com/tonym961/Specula-dist/main/windows/Specula-0.85.0.exe",
+    "installerUrl":  "https://raw.githubusercontent.com/tonym961/Specula-dist/main/windows/Specula-Setup-0.85.0.exe",
+    "sha256":  "922c841d48aee67e05ef9059ae68cb7877539865194116b13215a9e6ff2cb132",
+    "notes":  "0.85.0 - Prima anteprima per Windows: rubrica con preferiti, gruppi ed etichette, Mac in Standard e Alte prestazioni, VNC, Wake-on-LAN, barra di sessione mobile, aggiornamento automatico. RDP e SSH in arrivo."
+}
