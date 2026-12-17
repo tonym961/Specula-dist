@@ -1,0 +1,6 @@
+{
+    "versionName":  "0.85.0",
+    "appUrl":  "https://raw.githubusercontent.com/tonym961/Specula-dist/main/mac/Specula-0.85.0-macos.zip",
+    "sha256":  "b1c5912e46e94da5813cb16d473e9143d3e860511d377c0a5dc6ad5d9695bb2f",
+    "notes":  "0.85.0 - Prima anteprima per Mac (Apple Silicon): rubrica con preferiti, gruppi ed etichette, Mac in Standard e Alte prestazioni, VNC, RDP, Wake-on-LAN, barra di sessione mobile, aggiornamento automatico."
+}

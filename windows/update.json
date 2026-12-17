@@ -1,7 +1,7 @@
 {
-    "versionName":  "0.85.0",
-    "exeUrl":  "https://raw.githubusercontent.com/tonym961/Specula-dist/main/windows/Specula-0.85.0.exe",
-    "installerUrl":  "https://raw.githubusercontent.com/tonym961/Specula-dist/main/windows/Specula-Setup-0.85.0.exe",
-    "sha256":  "922c841d48aee67e05ef9059ae68cb7877539865194116b13215a9e6ff2cb132",
-    "notes":  "0.85.0 - Prima anteprima per Windows: rubrica con preferiti, gruppi ed etichette, Mac in Standard e Alte prestazioni, VNC, Wake-on-LAN, barra di sessione mobile, aggiornamento automatico. RDP e SSH in arrivo."
+    "versionName":  "0.85.1",
+    "exeUrl":  "https://raw.githubusercontent.com/tonym961/Specula-dist/main/windows/Specula-0.85.1.exe",
+    "installerUrl":  "https://raw.githubusercontent.com/tonym961/Specula-dist/main/windows/Specula-Setup-0.85.1.exe",
+    "sha256":  "efb373b81e7e57e8bf41e8b5b68b8fb12f5e30ce75844d0105e5f05986bbdfc5",
+    "notes":  "0.85.1 - Connessioni RDP ai PC Windows: il desktop segue la finestra, tasti Ctrl/Alt/Win bloccabili, scorciatoie di Windows, Ctrl+Alt+Canc, incolla digitando gli appunti, salva schermata. Nuova icona con l\u0027occhio giallo."
 }
